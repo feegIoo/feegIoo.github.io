@@ -4,7 +4,7 @@ const translations = Object.freeze({
   'translation-trichologist': 'trichologist',
   'translation-intro-1': 'I identify scalp conditions,',
   'translation-intro-2': 'and help treat the causes of hair loss.',
-  'translation-book-consultation': 'Book a Trichology Consultation',
+  'translation-book-consultation': 'Click to book a Trichology Consultation',
   'translation-consultation-details': '(30 min + recommendations by email, PLN 200)',
   'translation-consultation-location': ' in Warsaw (Młociny) or online.',
   'translation-phone': 'Phone: ',
