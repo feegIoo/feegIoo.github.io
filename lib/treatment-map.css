@@ -124,3 +124,11 @@
 .map-link, .map-top .map-surgery.map-link { border-color: #628fa8; box-shadow: inset 0 0 0 .45px #628fa8, 0 2px 6px #315d7416; }
 .map-link .map-article { background: #eaf5fb; border-color: #9cbed4; color: #1c6088; }
 .map-link:hover, .map-link:focus-visible { border-color: #2879a5; box-shadow: 0 5px 15px #326d8733; }
+
+/* Match the subcategory headings' heights within each branch, even for long translations. */
+@media (min-width: 651px) {
+  .map-panel:not(.map-expanded) .map-subbranches { grid-template-rows: auto 1fr; }
+  .map-panel:not(.map-expanded) .map-subbranch { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+  .map-panel:not(.map-expanded) .map-shared { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .map-panel:not(.map-expanded) .map-shared > :first-child { grid-row: span 2; }
+}
