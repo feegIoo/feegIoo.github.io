@@ -73,6 +73,12 @@
   .map-panel:not(.map-expanded) .map-tree { font-size: 13px; }
   .map-panel:not(.map-expanded) .map-between { width: 50%; }
   .map-dialog { width: 98vw; height: 96dvh; padding: 8px; border-radius: 12px; }
-  .map-dialog .map-dialog-body .map-canvas { --map-min-width: 640px; }
+  .map-dialog .map-dialog-body .map-canvas { --map-min-width: 0px; }
 }
 @media (prefers-reduced-motion: reduce) { .map-link, .map-control { transition: none; } }
+
+/* Keep percentage values intact and use the map's own pinch gesture in its expanded view. */
+.map-detail { overflow-wrap: normal; word-break: normal; }
+.map-dialog-body .map-scroll { touch-action: pan-x pan-y; }
+
+.map-dialog-body .map-tree { font-size: clamp(6px, 1.85cqi, 30px); }
