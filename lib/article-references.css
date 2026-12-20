@@ -1,0 +1,8 @@
+.paper-citation { font-size: .73em; vertical-align: super; line-height: 0; margin-left: .13em; white-space: nowrap; }
+.paper-citation a { font-weight: 500; text-decoration: none; color: #236994; }
+.paper-citation a:hover { text-decoration: underline; }
+.paper-sources { margin-top: 2rem; padding-top: 1.15rem; border-top: 1px solid #aeb8bb; text-align: left; }
+.paper-sources h2 { font-size: 1.15em; margin: 0 0 .75rem; }
+.paper-sources ol { margin: 0; padding-left: 1.65rem; }
+.paper-sources li { margin: 0 0 .65rem; line-height: 1.5; font-size: .9em; overflow-wrap: anywhere; }
+.paper-sources a { white-space: normal; }
