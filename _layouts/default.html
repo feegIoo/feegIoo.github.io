@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl"{% if page.editorial %} class="editorial-page"{% endif %}>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -384,6 +384,10 @@
   background: rgba(255, 255, 255, 0.30);
 }
   </style>
+  {% if page.editorial %}
+    {% if page.aga_nav %}<link rel="stylesheet" href="/lib/aga-article-nav.css">{% endif %}
+    <link rel="stylesheet" href="/lib/article-references.css?v=6">
+  {% endif %}
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FT1KCDMZJQ"></script>
   <script>
@@ -420,7 +424,7 @@
     </header>
 
     <div class="content-card">
-      <main class="content-inner">
+      <main class="content-inner{% if page.editorial %} article-editorial{% endif %}">
         {{ content }}
       </main>
     </div>
