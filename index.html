@@ -143,10 +143,24 @@
     }
 
 
-    /* Keep the two-column overview within compact desktop viewports.
-       On mobile and shorter screens content still scrolls naturally. */
+    /* Center the two-column overview vertically when it fits.
+       Auto margins collapse to zero when scrolling is necessary. */
+    @media (min-width: 1061px) {
+      body {
+        box-sizing: border-box;
+        min-height: 100vh;
+        min-height: 100dvh;
+        height: auto;
+        margin-block: 0;
+        padding-block: clamp(8px, 1.8vh, 15px);
+        display: flex;
+        flex-direction: column;
+      }
+      body > .container { flex: 0 0 auto; margin-block: auto; }
+    }
+
+    /* Keep the compact typography on shorter desktop screens. */
     @media (min-width: 1061px) and (max-height: 850px) {
-      body { margin-block: 0; padding-block: clamp(8px, 1.8vh, 15px); }
       .left-column h1 { margin-top: 3px; margin-bottom: .48em; }
       .left-column p { margin-block: .8em; }
       .left-column p:last-child { margin-bottom: 0; }
