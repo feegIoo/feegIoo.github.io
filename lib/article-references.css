@@ -6,3 +6,6 @@
 .paper-sources ol { margin: 0; padding-left: 1.65rem; }
 .paper-sources li { margin: 0 0 .65rem; line-height: 1.5; font-size: .9em; overflow-wrap: anywhere; }
 .paper-sources a { white-space: normal; }
+
+.article-text-link, .paper-sources a { color: #176da2 !important; text-decoration: underline; text-underline-offset: .15em; }
+.article-text-link:hover, .paper-sources a:hover { color: #10507c !important; }
