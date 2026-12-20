@@ -136,16 +136,6 @@
       font-weight: 400;
     }
 
-    .zoom-on-hover { position: relative; overflow: hidden; }
-
-    .zoom-on-hover img.normal {
-      width: 100%;
-      height: auto;
-      opacity: 0;
-      transition: opacity 1s ease;
-    }
-
-    .zoom-on-hover img.loaded { opacity: 1; }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FT1KCDMZJQ"></script>
   <script>
@@ -154,9 +144,7 @@
     gtag('js', new Date());
     gtag('config', 'G-FT1KCDMZJQ');
   </script>
-  <script type="text/javascript" src="lib/vue.min.js"></script>
-  <script type="text/javascript" src="lib/zoomOnHover.js"></script>
-  <link rel="stylesheet" type="text/css" href="lib/zoomOnHover.css">
+  <link rel="stylesheet" href="lib/treatment-map.css">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
   <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
   <script src="https://browser.sentry-cdn.com/8.26.0/bundle.tracing.replay.feedback.min.js" integrity="sha384-u3C514nxDqz0fD63HP7I6OLFjYG+rtx1pqptNYuXVGR1pUtVswV/6C0dWYs9PvE9" crossorigin="anonymous"></script>
@@ -192,52 +180,173 @@
       </p>
     </div>
 
-    <div class="right-column" id="app">
-      <zoom-on-hover img-normal="leczenie-lysienia-androgenowego-mapa-mysli.png" :scale="0.62" :clickable-colors="boxColors" :color-tolerance="35" @box-click="onBoxClick"></zoom-on-hover>
-    </div>
+    <section class="right-column" id="app" aria-label="Mapa leczenia łysienia androgenowego">
+      <div class="map-panel" id="map-panel">
+        <div class="map-tools">
+          <button type="button" class="map-control" id="map-open" aria-haspopup="dialog"><span aria-hidden="true">⤢</span> Powiększ mapę</button>
+        </div>
+        <div class="map-scroll" id="map-scroll">
+          <div class="map-canvas" id="map-canvas">
+            <div class="map-tree">
+              <div class="map-top">
+                <h2 class="map-root"><span class="map-emoji" aria-hidden="true">🧑‍🦲</span> Leczenie łysienia androgenowego</h2>
+                <a class="map-node map-surgery map-link" href="/przeszczep-wlosow/">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🧔🏻</span><span>Przeszczep włosów</span></span>
+    <span class="map-detail">„leczenie” chirurgiczne</span>
+    <span class="map-article">Artykuł <span aria-hidden="true">↗</span></span>
+  </a>
+              </div>
+              <div class="map-branches">
+                <section class="map-branch map-inhibit">
+                  <h3 class="map-heading"><span class="map-emoji" aria-hidden="true">⛔</span> Hamowanie łysienia</h3>
+                  <div class="map-subbranches">
+                    <div class="map-subbranch">
+                      <h4 class="map-subheading">Blokery receptora androgenowego <span class="map-emoji" aria-hidden="true">🔰 ⚔️</span></h4>
+                      <div class="map-nodes"><div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">💊</span><span>Spironolakton</span></span>
+    <span class="map-detail">💊 tabletki: 50 mg - 100 mg ♀️</span>
+    <span class="map-detail">💧 wcierka: 5 %</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🇪🇺</span><span>Fluridil</span></span>
+    <span class="map-detail">💧 wcierka Eucapil: 4 %</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🧪</span><span>KX-826 (Pyrilutamide)</span></span>
+    <span class="map-detail">💧 wcierka: 0,5 % - 1 %</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🧪</span><span>RU 58841</span></span>
+    <span class="map-detail">💧 wcierka: 2 % - 4 % ⚠️</span>
+    
+  </div></div>
+                    </div>
+                    <div class="map-subbranch">
+                      <h4 class="map-subheading">Inhibitory enzymu 5-alfa-reduktazy (blokery DHT) <span class="map-emoji" aria-hidden="true">📉</span></h4>
+                      <div class="map-nodes"><a class="map-node map-emphasis map-link" href="/leczenie-lysienia-androgenowego-u-mezczyzn/">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">💊</span><span>Finasteryd</span></span>
+    <span class="map-detail">💊 tabletki: 0,25 mg - 1 mg ✅</span>
+    <span class="map-detail">💧 wcierka: 0,001 % - 0,025 %</span>
+    <span class="map-article">Artykuł <span aria-hidden="true">↗</span></span>
+  </a>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">💊</span><span>Dutasteryd</span></span>
+    <span class="map-detail">💊 kapsułki: 0,5 mg</span>
+    <span class="map-detail">💉 mezoterapia: 0,01 % - 0,05 %</span>
+    
+  </div>
+<a class="map-node  map-link" href="/leczenie-lysienia-androgenowego-u-mezczyzn/">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">α</span><span>17α estradiol</span></span>
+    <span class="map-detail">💧 wcierka Pantostin: 0,1 %</span>
+    <span class="map-article">Artykuł <span aria-hidden="true">↗</span></span>
+  </a></div>
+                    </div>
+                  </div>
+                  <div class="map-shared"><a class="map-node  map-link" href="/leczenie-lysienia-androgenowego-u-mezczyzn/#palma-dynia">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🌿</span><span>Palma sabałowa</span></span>
+    <span class="map-detail">💊 kapsułki: 320 mg</span>
+    <span class="map-article">Artykuł <span aria-hidden="true">↗</span></span>
+  </a>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🧴</span><span>Ketokonazol</span></span>
+    <span class="map-detail">💧 szampon: 2%</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🧴</span><span>Pirokton Olaminy</span></span>
+    <span class="map-detail">💧 szampon: 1%</span>
+    
+  </div></div>
+                </section>
+                <section class="map-branch map-grow">
+                  <h3 class="map-heading"><span class="map-emoji" aria-hidden="true">📈</span> Stymulacja wzrostu włosów</h3>
+                  <div class="map-subbranches">
+                    <div class="map-subbranch">
+                      <h4 class="map-subheading">Włosy uzależnione od stosowania stymulatora <span class="map-emoji" aria-hidden="true">😔</span></h4>
+                      <div class="map-nodes"><a class="map-node map-emphasis map-link" href="/minoxidil/">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🍓</span><span>Minoxidil</span></span>
+    <span class="map-detail">💧 wcierka: 5 % ✅ 7 % - 12,5 %</span>
+    <span class="map-detail">💊 tabletki: 0,5 mg - 5 mg</span>
+    <span class="map-article">Artykuł <span aria-hidden="true">↗</span></span>
+  </a>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">👁️</span><span>Bimatoprost</span></span>
+    <span class="map-detail">💧 wcierka 1 %</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">👁️</span><span>Latanoprost</span></span>
+    <span class="map-detail">💧 wcierka 0,1 %</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🧬</span><span>peptydy dr Cyj</span></span>
+    <span class="map-detail">💉 mezoterapia: 4x co 2 tygodnie</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🩸</span><span>osocze bogatopłytkowe PRP</span></span>
+    <span class="map-detail">💉 mezoterapia: 3x co miesiąc</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">☁️</span><span>karboksyterapia</span></span>
+    <span class="map-detail">🧑‍⚕️ 10 - 15 zabiegów co 3 dni</span>
+    
+  </div></div>
+                    </div>
+                    <div class="map-subbranch">
+                      <h4 class="map-subheading">Włosy nie wypadają po odstawieniu <span class="map-emoji" aria-hidden="true">🤔</span></h4>
+                      <div class="map-nodes"><a class="map-node map-emphasis map-link" href="/mikronakluwanie/">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🪥</span><span>mikronakłuwanie</span></span>
+    <span class="map-detail">0,5 mm - 1,5 mm, co 1 - 4 tygodnie</span>
+    <span class="map-article">Artykuł <span aria-hidden="true">↗</span></span>
+  </a>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🟦</span><span>Stemoxidine</span></span>
+    <span class="map-detail">💧 wcierka Serioxyl: 5 %</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">💆‍♀️</span><span>masaż skóry głowy</span></span>
+    <span class="map-detail">codziennie, 15 - 60 minut</span>
+    
+  </div>
+<div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">🍓</span><span>Minoxidil</span></span>
+    <span class="map-detail">stosowany na brodę i brwi</span>
+    
+  </div></div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+              <div class="map-between"><div class="map-node ">
+    <span class="map-node-title"><span class="map-emoji" aria-hidden="true">😴</span><span>Melatonina</span></span>
+    <span class="map-detail">💧 wcierka: 0,1% - 0,5%</span>
+    
+  </div></div>
+            </div>
+          </div>
+        </div>
+        <p class="map-note">Mapa edukacyjna, nie indywidualny schemat leczenia.</p>
+      </div>
+      <dialog class="map-dialog" id="map-dialog" aria-label="Powiększona mapa leczenia">
+        <div class="map-dialog-toolbar">
+          <button type="button" class="map-control" id="map-minus" aria-label="Pomniejsz">−</button>
+          <button type="button" class="map-control" id="map-fit">Resetuj</button>
+          <button type="button" class="map-control" id="map-plus" aria-label="Powiększ">+</button>
+          <button type="button" class="map-control map-close" id="map-close" aria-label="Zamknij mapę">✕ Zamknij</button>
+        </div>
+        <div class="map-dialog-body" id="map-dialog-body"></div>
+      </dialog>
+    </section>
   </div>
 
-  <script>
-    if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
-      const element = document.querySelector('#app');
-      if (element) element.remove();
-    } else {
-      new Vue({
-        el: '#app',
-        components: { zoomOnHover: zoomOnHover },
-        data: {
-          boxColors: ['#c9daf8', '#efefef', '#fffef9', '#fff9d9', '#b6d7a8', '#b7d7a8']
-        },
-        methods: {
-          onBoxClick: function(position) {}
-        }
-      });
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      const addLoadedClass = () => {
-        const img = document.querySelector('.zoom-on-hover img.normal');
-        if (!img) return;
-        if (img.complete) img.classList.add('loaded');
-        else img.onload = () => img.classList.add('loaded');
-      };
-
-      const imgElement = document.querySelector('.zoom-on-hover img.normal');
-      if (imgElement) {
-        addLoadedClass();
-      } else {
-        const observer = new MutationObserver(mutationsList => {
-          mutationsList.forEach(mutation => {
-            if (mutation.addedNodes.length > 0 && mutation.addedNodes[0].nodeName === 'IMG') {
-              addLoadedClass();
-              observer.disconnect();
-            }
-          });
-        });
-        observer.observe(document.body, { childList: true, subtree: true });
-      }
-    });
-  </script>
+  <script src="lib/treatment-map.js"></script>
 
   <script>
     const GOOGLE_PLACE_ID = 'ChIJDc-ljHTLHkcR_eu7VTdGIvk';
