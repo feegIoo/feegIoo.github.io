@@ -54,3 +54,9 @@ body:has(.paper-sources) .site-footer { max-width: 820px; padding: 14px 24px 28p
   .article-editorial { font-size: 16px; }
   .article-editorial h1, .article-editorial .article-title { font-size: 1.95rem !important; }
 }
+
+.article-editorial .aga-section-nav { border-color: #cee3eb; }
+.article-editorial .aga-section-nav a { color: #176da2 !important; text-decoration-color: #75b1cf; font-weight: 500; }
+.article-editorial .aga-section-nav a:hover { color: #114c78 !important; }
+.article-editorial .aga-current { background: #e2f1f8 !important; color: #1c577d !important; border-color: #b7d6e7 !important; }
+.article-editorial .aga-other { background: #f9fdff !important; color: #176da2 !important; border-color: #b7d6e7 !important; }
