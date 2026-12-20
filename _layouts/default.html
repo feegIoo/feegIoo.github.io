@@ -94,7 +94,7 @@
 
     .brand:hover {
       color: var(--heading);
-      opacity: 0.92;
+      opacity: 1;
     }
 
     .brand-mark {
@@ -315,34 +315,25 @@
       }
     }
     
-/* 🔥 Apple-like hover (bez unoszenia, tylko scale + opacity) */
-
+/* Render the brand at real font sizes on hover, never as a scaled bitmap. */
 .brand {
-  display: inline-flex;
-  align-items: center;
   gap: 10px;
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
-              opacity 0.2s ease;
-  will-change: transform;
   cursor: pointer;
+  transition: color .16s ease;
 }
-
-.brand-mark img {
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
-              filter 0.2s ease;
-  will-change: transform;
+.brand:hover, .brand:focus-visible {
+  opacity: 1;
+  color: #176da2;
 }
-
-/* hover */
-.brand:hover {
-  opacity: 0.75;
-  transform: scale(1.03);
+.brand:hover .brand-title, .brand:focus-visible .brand-title {
+  font-size: 1.16rem;
 }
-
-/* ikonka trochę bardziej „żyje” */
-.brand:hover .brand-mark img {
-  transform: scale(1.06);
-  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.12));
+.brand:hover .brand-subtitle, .brand:focus-visible .brand-subtitle {
+  font-size: .91rem;
+}
+@media (max-width: 720px) {
+  .brand:hover .brand-title, .brand:focus-visible .brand-title { font-size: 1.04rem; }
+  .brand:hover .brand-subtitle, .brand:focus-visible .brand-subtitle { font-size: .85rem; }
 }
 
 /* Image modal */
