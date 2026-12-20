@@ -1,0 +1,29 @@
+.aga-article-nav, .aga-section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font: inherit;
+  line-height: 1.45;
+}
+.aga-article-nav .aga-current, .aga-article-nav .aga-other {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  border-radius: 9px;
+  padding: .5em .9em;
+  border: 1px solid #b7cbb0;
+  color: #355d30;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1em;
+}
+.aga-article-nav .aga-current { background: #e4efdf; }
+.aga-article-nav .aga-other { background: #fff; cursor: pointer; }
+.aga-article-nav .aga-other:hover { background: #f0f7ec; border-color: #6b935f; }
+.aga-section-nav { padding: .7em 0; border-top: 1px solid #e6e3df; border-bottom: 1px solid #e6e3df; margin-bottom: 1.7em; gap: .4em 1em; }
+.aga-section-nav a { color: #815b3b; text-decoration: underline; text-underline-offset: .15em; font-size: .95em; }
+.aga-section-nav a:hover { color: #355d30; }
+.aga-article-nav a:focus-visible, .aga-section-nav a:focus-visible { outline: 2px solid #397fbb; outline-offset: 3px; }
+[id="blokowanie-dht"], [id="finasteryd"], [id="finasteryd-0025"], [id="finasteryd-001"], [id="alfatradiol"], [id="palma-dynia"] { scroll-margin-top: 22px; }
