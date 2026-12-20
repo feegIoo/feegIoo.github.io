@@ -321,6 +321,12 @@
   cursor: pointer;
   transition: color .16s ease;
 }
+.brand-title, .brand-subtitle {
+  transition: font-size 240ms cubic-bezier(.25, .1, .25, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-title, .brand-subtitle { transition: none; }
+}
 .brand:hover, .brand:focus-visible {
   opacity: 1;
   color: #176da2;
