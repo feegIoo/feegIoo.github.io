@@ -16,40 +16,10 @@ image: /minoxidil/minoxidil.jpg
     max-width: 100%;
     height: auto;
     cursor: zoom-in;
-    transition: transform 0.25s ease;
-    transform-origin: center center;
   }
 
-  @media (min-width: 700px) {
-    .bottom-image img.zoomable:hover {
-      transform: scale(1.8);
-      z-index: 10;
-      position: relative;
-    }
-  }
 </style>
 
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const img = document.querySelector(".bottom-image img");
-
-    if (!img) return;
-
-    img.classList.add("zoomable");
-
-    img.addEventListener("mouseenter", function () {
-      if (window.innerWidth >= 700) {
-        img.style.transform = "scale(1.8)";
-      }
-    });
-
-    img.addEventListener("mouseleave", function () {
-      if (window.innerWidth >= 700) {
-        img.style.transform = "scale(1)";
-      }
-    });
-  });
-</script>
 
 <div>
   <b>
