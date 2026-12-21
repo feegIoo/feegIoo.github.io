@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "translations": [
+    {
+      "file": "index.html",
+      "dictionary": "lib/treatment-map-i18n.js",
+      "variable": "dictionary"
+    },
+    {
+      "frontMatter": {
+        "bilingual": true
+      },
+      "dictionary": "lib/aga-article-i18n.js",
+      "variable": "dictionary"
+    }
+  ]
+}
